@@ -1,0 +1,5 @@
+{
+  "name": "Loveable AI Clone",
+  "description": "An AI-powered webapp that allows users to generate, edit, and deploy custom AI-generated websites automatically using the Gemini API.",
+  "requestFramePermissions": []
+}
